@@ -1,0 +1,9 @@
+Filename,Method,SNR,MSE,PSNR,Correlation
+22__19_07_13_adventure_maniobra.wav,RL-Based,23.32,0.0018,38.13,0.9977
+22__19_07_13_adventure_maniobra.wav,Traditional,23.31,0.0018,38.12,0.9977
+6__10_07_13_marDeCangas_Entra.wav,RL-Based,43.74,0.0000,66.83,1.0000
+6__10_07_13_marDeCangas_Entra.wav,Traditional,42.16,0.0001,65.25,1.0000
+79__23_07_13_H3_zodiac.wav,RL-Based,28.98,0.0004,49.17,0.9994
+79__23_07_13_H3_zodiac.wav,Traditional,28.35,0.0004,48.55,0.9993
+82__27_09_13_H3_lluvia.wav,RL-Based,42.03,0.0000,66.56,1.0000
+82__27_09_13_H3_lluvia.wav,Traditional,39.71,0.0001,64.23,0.9999
